@@ -15,6 +15,9 @@ function handleClick() {
 
     // Add one to click count
     clicks = clicks + 1;
+    if (clicks == 10) {
+        (alert)("You have reached level 2, and clicks are now worth 2!")
+    }
     
     //Update display
     clickDisplay.innerText = "Clicks: " + clicks;
